@@ -473,8 +473,17 @@ function App() {
             <p className="font-semibold mb-2" style={{ color: 'var(--card-text-primary)' }}>
               Built with 💚 in Guam 🌴
             </p>
-            <p className="text-sm mb-4" style={{ color: 'var(--card-text-secondary)' }}>
+            <p className="text-sm mb-3" style={{ color: 'var(--card-text-secondary)' }}>
               React • TypeScript • Luxon • Accurate DST handling
+            </p>
+            <p className="text-sm mb-4" style={{ color: 'var(--card-text-secondary)' }}>
+              Help &amp; Contact:{' '}
+              <a
+                href="mailto:support@shimizu-technology.com"
+                className="font-medium text-ocean-600 dark:text-ocean-400 underline underline-offset-2 hover:text-ocean-700 dark:hover:text-ocean-300 focus:outline-none focus-visible:ring-2 focus-visible:ring-ocean-400 focus-visible:ring-offset-2 rounded"
+              >
+                support@shimizu-technology.com
+              </a>
             </p>
             <details style={{ color: 'var(--card-text-secondary)' }}>
               <summary className="cursor-pointer hover:text-ocean-600 dark:hover:text-ocean-400 inline-flex items-center gap-2 text-xs">
